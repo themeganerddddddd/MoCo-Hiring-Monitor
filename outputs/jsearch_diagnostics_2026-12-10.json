@@ -1,0 +1,111 @@
+{
+  "run_date": "2026-12-10",
+  "started_utc": "2026-12-10T18:48:09Z",
+  "finished_utc": "2026-12-10T18:50:28Z",
+  "date_posted": "week",
+  "num_pages": 5,
+  "jobs_scanned_count": 242,
+  "jobs_in_moco_count": 234,
+  "new_jobs_count": 156,
+  "new_companies_count": 21,
+  "queries": [
+    {
+      "query": "jobs in Montgomery County, MD",
+      "status": "ok",
+      "jobs_returned": 49,
+      "jobs_in_moco": 43,
+      "new_jobs_inserted": 22,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        },
+        {
+          "city": "Washington",
+          "state": "District of Columbia",
+          "location": "Washington, DC"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland  (+1 other)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in North Bethesda, MD",
+      "status": "ok",
+      "jobs_returned": 42,
+      "jobs_in_moco": 41,
+      "new_jobs_inserted": 29,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Montgomery Village, MD",
+      "status": "ok",
+      "jobs_returned": 41,
+      "jobs_in_moco": 41,
+      "new_jobs_inserted": 22,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [],
+      "error": ""
+    },
+    {
+      "query": "jobs in Clarksburg, MD",
+      "status": "ok",
+      "jobs_returned": 45,
+      "jobs_in_moco": 44,
+      "new_jobs_inserted": 36,
+      "new_companies_detected": 5,
+      "rejected_location_samples": [
+        {
+          "city": "Walkersville",
+          "state": "Maryland",
+          "location": "Walkersville, MD"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Wheaton, MD",
+      "status": "ok",
+      "jobs_returned": 18,
+      "jobs_in_moco": 18,
+      "new_jobs_inserted": 13,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [],
+      "error": ""
+    },
+    {
+      "query": "jobs in Olney, MD",
+      "status": "ok",
+      "jobs_returned": 47,
+      "jobs_in_moco": 47,
+      "new_jobs_inserted": 34,
+      "new_companies_detected": 4,
+      "rejected_location_samples": [],
+      "error": ""
+    }
+  ]
+}
