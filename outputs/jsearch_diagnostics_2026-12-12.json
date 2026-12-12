@@ -1,0 +1,133 @@
+{
+  "run_date": "2026-12-12",
+  "started_utc": "2026-12-12T18:49:46Z",
+  "finished_utc": "2026-12-12T18:50:31Z",
+  "date_posted": "week",
+  "num_pages": 5,
+  "jobs_scanned_count": 280,
+  "jobs_in_moco_count": 266,
+  "new_jobs_count": 178,
+  "new_companies_count": 21,
+  "queries": [
+    {
+      "query": "jobs in Montgomery County, MD",
+      "status": "ok",
+      "jobs_returned": 47,
+      "jobs_in_moco": 39,
+      "new_jobs_inserted": 22,
+      "new_companies_detected": 2,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Rockville, MD",
+      "status": "ok",
+      "jobs_returned": 42,
+      "jobs_in_moco": 40,
+      "new_jobs_inserted": 27,
+      "new_companies_detected": 2,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Bethesda, MD",
+      "status": "ok",
+      "jobs_returned": 49,
+      "jobs_in_moco": 48,
+      "new_jobs_inserted": 38,
+      "new_companies_detected": 4,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Silver Spring, MD",
+      "status": "ok",
+      "jobs_returned": 45,
+      "jobs_in_moco": 45,
+      "new_jobs_inserted": 29,
+      "new_companies_detected": 5,
+      "rejected_location_samples": [],
+      "error": ""
+    },
+    {
+      "query": "jobs in Gaithersburg, MD",
+      "status": "ok",
+      "jobs_returned": 49,
+      "jobs_in_moco": 47,
+      "new_jobs_inserted": 33,
+      "new_companies_detected": 6,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Germantown, MD",
+      "status": "ok",
+      "jobs_returned": 48,
+      "jobs_in_moco": 47,
+      "new_jobs_inserted": 29,
+      "new_companies_detected": 2,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    }
+  ]
+}
