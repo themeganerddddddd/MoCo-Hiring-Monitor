@@ -1,0 +1,128 @@
+{
+  "run_date": "2026-12-13",
+  "started_utc": "2026-12-13T18:18:28Z",
+  "finished_utc": "2026-12-13T18:19:41Z",
+  "date_posted": "week",
+  "num_pages": 5,
+  "jobs_scanned_count": 259,
+  "jobs_in_moco_count": 248,
+  "new_jobs_count": 152,
+  "new_companies_count": 9,
+  "queries": [
+    {
+      "query": "jobs in Montgomery County, MD",
+      "status": "ok",
+      "jobs_returned": 42,
+      "jobs_in_moco": 36,
+      "new_jobs_inserted": 6,
+      "new_companies_detected": 0,
+      "rejected_location_samples": [
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        },
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale, MD"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in North Bethesda, MD",
+      "status": "ok",
+      "jobs_returned": 42,
+      "jobs_in_moco": 41,
+      "new_jobs_inserted": 22,
+      "new_companies_detected": 1,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Montgomery Village, MD",
+      "status": "ok",
+      "jobs_returned": 45,
+      "jobs_in_moco": 45,
+      "new_jobs_inserted": 24,
+      "new_companies_detected": 1,
+      "rejected_location_samples": [],
+      "error": ""
+    },
+    {
+      "query": "jobs in Clarksburg, MD",
+      "status": "ok",
+      "jobs_returned": 42,
+      "jobs_in_moco": 40,
+      "new_jobs_inserted": 34,
+      "new_companies_detected": 2,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Wheaton, MD",
+      "status": "ok",
+      "jobs_returned": 45,
+      "jobs_in_moco": 44,
+      "new_jobs_inserted": 29,
+      "new_companies_detected": 2,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Olney, MD",
+      "status": "ok",
+      "jobs_returned": 43,
+      "jobs_in_moco": 42,
+      "new_jobs_inserted": 37,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [
+        {
+          "city": "Riverdale Park",
+          "state": "Maryland",
+          "location": "Riverdale Park, MD"
+        }
+      ],
+      "error": ""
+    }
+  ]
+}
