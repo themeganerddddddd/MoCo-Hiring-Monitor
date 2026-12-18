@@ -1,0 +1,154 @@
+{
+  "run_date": "2026-12-18",
+  "started_utc": "2026-12-18T09:59:21Z",
+  "finished_utc": "2026-12-18T10:00:08Z",
+  "date_posted": "week",
+  "num_pages": 5,
+  "jobs_scanned_count": 279,
+  "jobs_in_moco_count": 262,
+  "new_jobs_count": 163,
+  "new_companies_count": 31,
+  "queries": [
+    {
+      "query": "jobs in Montgomery County, MD",
+      "status": "ok",
+      "jobs_returned": 48,
+      "jobs_in_moco": 41,
+      "new_jobs_inserted": 25,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland  (+1 other)"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Rockville, MD",
+      "status": "ok",
+      "jobs_returned": 48,
+      "jobs_in_moco": 47,
+      "new_jobs_inserted": 29,
+      "new_companies_detected": 8,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Bethesda, MD",
+      "status": "ok",
+      "jobs_returned": 49,
+      "jobs_in_moco": 45,
+      "new_jobs_inserted": 36,
+      "new_companies_detected": 6,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Silver Spring, MD",
+      "status": "ok",
+      "jobs_returned": 45,
+      "jobs_in_moco": 44,
+      "new_jobs_inserted": 28,
+      "new_companies_detected": 5,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Gaithersburg, MD",
+      "status": "ok",
+      "jobs_returned": 43,
+      "jobs_in_moco": 41,
+      "new_jobs_inserted": 24,
+      "new_companies_detected": 7,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Germantown, MD",
+      "status": "ok",
+      "jobs_returned": 46,
+      "jobs_in_moco": 44,
+      "new_jobs_inserted": 21,
+      "new_companies_detected": 2,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    }
+  ]
+}
