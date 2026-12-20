@@ -1,0 +1,158 @@
+{
+  "run_date": "2026-12-20",
+  "started_utc": "2026-12-20T09:41:33Z",
+  "finished_utc": "2026-12-20T09:42:21Z",
+  "date_posted": "week",
+  "num_pages": 5,
+  "jobs_scanned_count": 269,
+  "jobs_in_moco_count": 252,
+  "new_jobs_count": 160,
+  "new_companies_count": 17,
+  "queries": [
+    {
+      "query": "jobs in Montgomery County, MD",
+      "status": "ok",
+      "jobs_returned": 45,
+      "jobs_in_moco": 40,
+      "new_jobs_inserted": 11,
+      "new_companies_detected": 1,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland  (+1 other)"
+        },
+        {
+          "city": "",
+          "state": "Maryland",
+          "location": "Maryland"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Takoma Park, MD",
+      "status": "ok",
+      "jobs_returned": 46,
+      "jobs_in_moco": 43,
+      "new_jobs_inserted": 25,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "Chillum",
+          "state": "Maryland",
+          "location": "Chillum, MD"
+        },
+        {
+          "city": "Langley Park",
+          "state": "Maryland",
+          "location": "Langley Park, MD  (+1 other)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Potomac, MD",
+      "status": "ok",
+      "jobs_returned": 43,
+      "jobs_in_moco": 41,
+      "new_jobs_inserted": 31,
+      "new_companies_detected": 5,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Kensington, MD",
+      "status": "ok",
+      "jobs_returned": 43,
+      "jobs_in_moco": 43,
+      "new_jobs_inserted": 29,
+      "new_companies_detected": 1,
+      "rejected_location_samples": [],
+      "error": ""
+    },
+    {
+      "query": "jobs in Burtonsville, MD",
+      "status": "ok",
+      "jobs_returned": 44,
+      "jobs_in_moco": 43,
+      "new_jobs_inserted": 36,
+      "new_companies_detected": 4,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "query": "jobs in Damascus, MD",
+      "status": "ok",
+      "jobs_returned": 48,
+      "jobs_in_moco": 42,
+      "new_jobs_inserted": 28,
+      "new_companies_detected": 3,
+      "rejected_location_samples": [
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        },
+        {
+          "city": "",
+          "state": "",
+          "location": "Anywhere"
+        }
+      ],
+      "error": ""
+    }
+  ]
+}
